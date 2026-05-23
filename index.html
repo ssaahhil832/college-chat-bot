@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JNTUACEA Chatbot - College Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🎓 JNTUACEA College Assistant</h1>
+                <p>Your AI-Powered College Guide</p>
+            </div>
+        </header>
+
+        <!-- Main Chat Interface -->
+        <main class="chat-container">
+            <!-- Chat Messages Area -->
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>Hello! 👋 I'm your JNTUACEA College Assistant. I'm here to help you with any questions about the college, courses, admissions, campus life, and more. How can I assist you today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-section">
+                <form id="chatForm" class="chat-form">
+                    <div class="input-wrapper">
+                        <input 
+                            type="text" 
+                            id="messageInput" 
+                            placeholder="Ask me anything about JNTUACEA..." 
+                            autocomplete="off"
+                        >
+                        <button type="submit" id="sendBtn" class="send-btn">
+                            <span>Send</span>
+                            <span class="send-icon">➤</span>
+                        </button>
+                    </div>
+                    <div id="fileUpload" class="file-upload-section">
+                        <label for="fileInput" class="file-label">
+                            📎 Upload Document (PDF, TXT, etc.)
+                        </label>
+                        <input 
+                            type="file" 
+                            id="fileInput" 
+                            accept=".pdf,.txt,.doc,.docx" 
+                            style="display: none;"
+                        >
+                        <div id="fileName" class="file-name"></div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Status Indicator -->
+            <div id="statusIndicator" class="status-indicator hidden">
+                <span class="loading-dot"></span>
+                <span id="statusText">Processing...</span>
+            </div>
+        </main>
+
+        <!-- Sidebar with Quick Info -->
+        <aside class="sidebar">
+            <div class="sidebar-content">
+                <h3>Quick Links</h3>
+                <ul class="quick-links">
+                    <li><a href="#" onclick="suggestQuestion('Tell me about JNTUACEA')">About College</a></li>
+                    <li><a href="#" onclick="suggestQuestion('What are the admission requirements?')">Admissions</a></li>
+                    <li><a href="#" onclick="suggestQuestion('What courses are available?')">Courses</a></li>
+                    <li><a href="#" onclick="suggestQuestion('Tell me about campus facilities')">Campus Life</a></li>
+                    <li><a href="#" onclick="suggestQuestion('How can I contact the college?')">Contact</a></li>
+                </ul>
+
+                <h3>College Info</h3>
+                <div class="info-box">
+                    <p><strong>Location:</strong> Anantapur, AP</p>
+                    <p><strong>Established:</strong> 1946</p>
+                    <p><strong>Students:</strong> 3000+</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="loading-spinner hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

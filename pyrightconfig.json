@@ -1,0 +1,10 @@
+{
+    "pythonVersion": "3.12",
+    "pythonPath": "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "typeCheckingMode": "basic",
+    "include": ["**"],
+    "exclude": ["**/node_modules", "**/__pycache__", ".venv", "venv"],
+    "venvPath": ".",
+    "reportMissingImports": true,
+    "reportMissingModuleSource": true
+}
